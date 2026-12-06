@@ -63,7 +63,7 @@ flowchart TD
 Sıradan bir ERC-20 tokenının ötesinde, sözleşme doğrudan protokol seviyesinde özel fonksiyonlar barındırır:
 1. **`burn(uint256 value)` & `burnFrom(address account, uint256 value)`:** Tokenların kalıcı olarak on-chain yok edilmesini sağlar.
 2. **`burnForATP(uint256 value)`:** Yakılan her 1 $WERR ($10^{18}$ wei) karşılığında $10^9$ ATP metabolik hesaplama birimi üretir (`1 Gwei = 1 ATP`). Bu kota, Werralim sinaps işleme önceliği satın almakta kullanılır. Zincirdeki event'ler `werr_burn_watcher` arka plan servisi ile dinlenip veritabanına ATP kredisi olarak işlenir.
-3. **`burnForReflex(uint256 value, bytes32 queryHash)`:** Answerr yapay biliş motorunda sıfır-VRAM System-1 refleks kararları satın almak için harcanan tokenları görev karmasıyla (`queryHash`) zincire mühürler.
+3. **`burnForReflex(uint256 value, bytes32 queryHash)`:** Answerr yapay biliş motorunda Sabit-Depolamalı (O(1)) System-1 refleks kararları satın almak için harcanan tokenları görev karmasıyla (`queryHash`) zincire mühürler.
 4. **`permit(...)`:** Kullanıcıların gas ücreti ödemeden, EIP-712 kriptografik imzalarıyla bakiye harcama yetkisi vermesini sağlar.
 
 ### 2.3. Doğrulama ve Mühür Durumu (BaseScan)

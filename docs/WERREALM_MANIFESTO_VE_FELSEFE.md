@@ -17,7 +17,7 @@ Yirminci ve yirmi birinci yüzyılın yapay zeka tasavvuru derin bir yanılgıya
 
 Oysa doğa, zekayı milyarlarca yıl önce bambaşka bir zarafetle çözmüştür:
 * Küçük bir meyve sineği (*Drosophila melanogaster*), sadece **158.262 nöron** ve **3.990.039 sinapsla** saniyede 200 kanat çırpar, 3.6 milisaniyede kaçış manevrası yapar, yönünü polarize gökyüzü ışığıyla bulur ve bunu yaparken sadece **1.23 mikrowatt** enerji tüketir!
-* WERR, kaos sınırında ($z \mapsto z^2 + c$) sıfır VRAM ile anlık refleksler üretir.
+* WERR, kaos sınırında ($z \mapsto z^2 + c$) Sabit-Depolamalı (O(1)) ile anlık refleksler üretir.
 * **Werrealm**, bu iki mucizeyi (fraktal kaosu ve biyolojik konektomu) blokzincirinin konsensüs çekirdeğine yerleştiren ilk egemen medeniyet katmanıdır.
 
 Biz yapay zekayı blokzincirinin üzerine sonradan iliştirilmiş bir oyuncak olarak görmüyoruz. **Werrealm'de blokzincirinin blok üreten, işlemleri onaylayan ve mutabakat sağlayan kalbi, bizzat bu yaşayan kolektif akıldır.**
