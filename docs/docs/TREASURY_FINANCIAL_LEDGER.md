@@ -1,9 +1,9 @@
 # WERREALM SOVEREIGN TREASURY & FINANCIAL LEDGER
-**Fiscal Period:** 2026-11  
+**Fiscal Period:** 2026-11..2026-12  
 **Governing Institution:** ITOUCH BILISIM SISTEMLERI LTD. STI.  
 **R&D Campus:** Cukurova University Technopark (Teknokent), Adana, Turkey  
 **Single Source of Truth:** `werrealm/data/treasury_ledger.json`  
-**Last Audit Timestamp:** 2026-11-04T18:32:58Z  
+**Last Audit Timestamp:** 2026-12-06T10:48:30Z  
 
 ---
 
@@ -13,10 +13,10 @@ Werrealm operates on a self-sustaining, revenue-backed DePIN model. Commercial r
 
 | Financial Metric | Amount (USD) | Status / Notes |
 | :--- | :--- | :--- |
-| **Gross Revenue (Inflow)** | **$598.00** | Verified Commercial B2B Contracts |
+| **Gross Revenue (Inflow)** | **$830.03** | Verified Commercial B2B Contracts |
 | **Operating Expenses (OpEx)** | **-$498.00** | Bare-metal cluster & developer tooling |
-| **Net Operational Surplus** | **+$100.00** | **Net Free Cash Flow (+16.72%)** |
-| **Allocated Burn Reserve** | **$100.00** | **100% of Net Surplus earmarked for $WERR Burn** |
+| **Net Operational Surplus** | **+$332.03** | **Net Free Cash Flow (+40.0%)** |
+| **Allocated Burn Reserve** | **$332.03** | **100% of Net Surplus earmarked for $WERR Burn** |
 | **Financial Health Rating** | **SUSTAINABLE_PILOT_PHASE** | Net Sustainable from Genesis Month |
 
 ---
@@ -27,6 +27,8 @@ Werrealm operates on a self-sustaining, revenue-backed DePIN model. Commercial r
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `INC-2026-11-001` | 2026-10-31 | **Werracle Risk Radar (radar.werracle.com)**<br/>*Institutional B2B DaaS License* | **Bekirhan Dagli (Independent Liquidator Operator)**<br/><small>Initially deployed under Pro Plan ($149 base); upgraded to Institutional Tier ($499 valuation / differential settlement) to unlock dedicated high-frequency Morpho/Aave websocket streams.</small> | **$499.00** | `PAID_CONFIRMED` |
 | `INC-2026-11-002` | 2026-11-03 | **Answerr AI Decision API (answerr.me)**<br/>*answerr Pro Subscription* | **ITouch Systems UA (Ukraine)**<br/><small>1,000,000 Neuromorphic 0-VRAM System-1 Decision Quota (Enterprise API Gateway)</small> | **$99.00** | `PAID_CONFIRMED` |
+| `INC-2026-12-001` | 2026-12-06 | **Answerr AI Decision API (answerr.me)**<br/>*answerr Pro Subscription (Prorated 26 Days)* | **ITouch Systems UA (Ukraine)**<br/><small>1,000,000 Deterministic System-1 Decision Quota (26-Day Prorated Period: 2026-12-06 to 2026-12-31)</small> | **$83.03** | `PAID_CONFIRMED` |
+| `INC-2026-12-002` | 2026-12-01 | **Werracle Risk Radar (radar.werracle.com)**<br/>*Institutional B2B DaaS License (Monthly Renewal)* | **Bekirhan Dagli (Independent Liquidator Operator)**<br/><small>High-Frequency Morpho/Aave OEV & Liquidation Telemetry Stream (Period: 2026-12-01 to 2026-12-31 Inclusive)</small> | **$149.00** | `PAID_CONFIRMED` |
 
 ---
 
@@ -45,8 +47,8 @@ Werrealm operates on a self-sustaining, revenue-backed DePIN model. Commercial r
 
 * **Burn Policy:** `HYBRID_SOVEREIGN_BURN`
 * **Target Dead Address:** [`0x000000000000000000000000000000000000dEaD`](https://basescan.org/address/0x000000000000000000000000000000000000dEaD)
-* **Monthly Net Surplus Allocated:** **$100.00 USD**
-* **Target Token Burn Quota (Genesis Baseline):** **100,000 WERR**
+* **Monthly Net Surplus Allocated:** **$332.03 USD**
+* **Target Token Burn Quota (Genesis Baseline):** **332,030 WERR**
 * **Execution Mechanism:**
   1. **Proof-of-Sale Event Burns:** Immediate on-chain burn anchored with client invoice/receipt proof.
   2. **Surplus Sinking Fund:** Month-end net operational surplus executed on-chain to remove tokens from circulating supply.

@@ -3,19 +3,19 @@
   "governing_entity": "ITOUCH BILISIM SISTEMLERI LTD. STI.",
   "location": "Cukurova University Technopark (Teknokent), Adana, Turkey",
   "fiscal_year": 2026,
-  "period": "2026-11",
+  "period": "2026-11..2026-12",
   "currency": "USD",
-  "last_updated": "2026-11-04T18:32:58Z",
+  "last_updated": "2026-12-06T10:48:30Z",
   "accounting_standard": "IFRS 15 / IAS 24 Compliant Disclosure (Related-Party & Pilot Commercial Telemetry Inflow)",
   "summary": {
-    "total_gross_revenue_usd": 598.0,
+    "total_gross_revenue_usd": 830.03,
     "total_operating_expenses_usd": 498.0,
-    "net_operational_surplus_usd": 100.0,
-    "operating_margin_percentage": 16.72,
+    "net_operational_surplus_usd": 332.03,
+    "operating_margin_percentage": 40.0,
     "financial_health": "SUSTAINABLE_PILOT_PHASE",
-    "allocated_burn_reserve_usd": 100.0,
+    "allocated_burn_reserve_usd": 332.03,
     "total_werr_burned_to_date": 99000.0,
-    "notes": "Verified cash inflows ($598) cover 100% of bare-metal infrastructure, domain & tooling ($498) and leave +$100 net surplus earmarked for deflationary token sink."
+    "notes": "Verified cash inflows ($830.03) cover 100% of bare-metal infrastructure, domain & tooling ($498.00) and leave +$332.03 net surplus earmarked for deflationary token sink."
   },
   "incomes": [
     {
@@ -46,6 +46,40 @@
       "invoice_no": "INV-2026-0CA652A1",
       "valid_until": "2026-12-04",
       "amount_usd": 99.0,
+      "billing_cycle": "Monthly",
+      "payment_status": "PAID_CONFIRMED",
+      "tax_treatment": "%0 VAT (Teknopark R&D Software Exemption)"
+    },
+    {
+      "id": "INC-2026-12-001",
+      "date": "2026-12-06",
+      "product_platform": "Answerr AI Decision API (answerr.me)",
+      "tier": "answerr Pro Subscription (Prorated 26 Days)",
+      "revenue_classification": "PILOT_CROSS_BORDER_RELATED_PARTY",
+      "counterparty": "ITouch Systems UA (Ukraine)",
+      "counterparty_disclosure": "Affiliated cross-border corporate entity (admin@itouchsystems.com.ua, acc_eeec3450af67). Offline bank wire renewal for Dec 6–31, 2026 inclusive (26/31 days @ $99.00/mo).",
+      "deployment_reference": "pay_2feb922c11c1421e (Production Decisioning Gateway)",
+      "description": "1,000,000 Deterministic System-1 Decision Quota (26-Day Prorated Period: 2026-12-06 to 2026-12-31)",
+      "invoice_no": "INV-2026-2FEB922C",
+      "valid_until": "2026-12-31",
+      "amount_usd": 83.03,
+      "billing_cycle": "Prorated Monthly (26d)",
+      "payment_status": "PAID_CONFIRMED",
+      "tax_treatment": "%0 VAT (Teknopark R&D Software Exemption)"
+    },
+    {
+      "id": "INC-2026-12-002",
+      "date": "2026-12-01",
+      "product_platform": "Werracle Risk Radar (radar.werracle.com)",
+      "tier": "Institutional B2B DaaS License (Monthly Renewal)",
+      "revenue_classification": "PILOT_INDEPENDENT_OPERATOR",
+      "counterparty": "Bekirhan Dagli (Independent Liquidator Operator)",
+      "counterparty_disclosure": "Stakeholder / Co-Founder acting as independent infrastructure operator running custom arbitrage/liquidation bots (Orak 4.3.5 / Oraketh 0.8.0). Offline payment renewal for Dec 1–31, 2026 inclusive.",
+      "deployment_reference": "WIRE-RENEWAL-DEC2026-BD (bdagli@teknosanat.com.tr)",
+      "description": "High-Frequency Morpho/Aave OEV & Liquidation Telemetry Stream (Period: 2026-12-01 to 2026-12-31 Inclusive)",
+      "invoice_no": "INV-2026-DEC-32498",
+      "valid_until": "2026-12-31",
+      "amount_usd": 149.0,
       "billing_cycle": "Monthly",
       "payment_status": "PAID_CONFIRMED",
       "tax_treatment": "%0 VAT (Teknopark R&D Software Exemption)"
@@ -93,8 +127,8 @@
     "burn_policy": "HYBRID_SOVEREIGN_BURN",
     "description": "1) Immediate Proof-of-Sale Burn anchored with invoice hash on-chain + 2) 100% of Net Monthly Operational Surplus allocated to burn reserve",
     "dead_address": "0x000000000000000000000000000000000000dEaD",
-    "current_surplus_usd": 100.0,
-    "target_burn_werr_nominal": 100000.0,
+    "current_surplus_usd": 332.03,
+    "target_burn_werr_nominal": 332030.0,
     "burn_events": [
       {
         "event_id": "BURN-2026-11-001",
