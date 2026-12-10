@@ -13,7 +13,7 @@
 
 **Werrealm** is the world's first bio-synthetic, neuromorphic, in-consensus oracle blockchain network.
 
-By unifying the **Werror Engine** (Orbital Error Dynamics & Byzantine Fault Immunity), the **Werrite Engine** (Deterministic Q16.16 EVM-Parity & Lean4-Certified Arithmetic Shield), the **Werralim Biological Connectome Simulation** (FlyWire whole-brain connectome with 158,262 **Werron** synapses), the **Werracle In-Consensus Oracle**, and **Lean4 formally verified mathematics** (81 theorems), Werrealm solves the fundamental trilemma of AI on blockchain: zero VRAM consumption, 100% integer EVM parity, and zero-latency biological reflexes.
+By unifying the **Werror Engine** (Orbital Error Dynamics & Byzantine Fault Immunity), the **Werrite Engine** (Deterministic Q16.16 EVM-Parity & Lean4-Certified Arithmetic Shield), the **Werralim Biological Connectome Simulation** (FlyWire whole-brain connectome with 158,262 **Werron** synapses), the **Werracle In-Consensus Oracle**, and **Lean 4 formally verified mathematics** (865 WERR machine-checked theorems + 1,289 curated external axiom-free reference theorems = **2,154 searchable zero-sorry proofs** across 11 suites), Werrealm solves the fundamental trilemma of AI on blockchain: **Constant-Storage ($O(1)$ / 24-Byte) procedural weight derivation**, 100% integer EVM parity, and deterministic biological reflexes.
 
 ---
 
@@ -75,8 +75,8 @@ Werrealm runs on an enterprise dual-socket NUMA server with 40 CPU threads, 251 
 ---
 
 ## Scientific & Patent Foundations
-- **Patent:** TÜRKPATENT National Priority Application TR 2026/016633
-- **Mathematics:** 81 Lean4 formally verified theorems (GDT PR #2 Unified Density, Niemeier 24D Moonshine)
+- **Patents:** TÜRKPATENT National Priority Applications `TR 2026/016285`, `TR 2026/016633`, `TR 2026/020266`
+- **Mathematics:** 865 WERR + 1,289 curated external = **2,154 searchable Lean 4 theorems** (`11 Suites · 64 Files · 0 sorry`)
 - **Neuromorphic Substrate:** Princeton FlyWire whole-brain Drosophila connectome
 
 ---
@@ -103,7 +103,7 @@ All monographs, formal Lean 4 specifications, and empirical datasets across the 
 | **13** | **Paper 13: GDT v3.0** | Machine-Certified Lean 4 Formalization of the General Divisor Theorem (v2) | [**`10.5281/zenodo.23316068`**](https://doi.org/10.5281/zenodo.23316068) | [`10.5281/zenodo.23425590`](https://doi.org/10.5281/zenodo.23425590) | **Lean 4 (`81 Theorems, 0 sorry`)** • Companion v1: [`10.5281/zenodo.23426323`](https://doi.org/10.5281/zenodo.23426323) ([`v1: 23426324`](https://doi.org/10.5281/zenodo.23426324)) | [`pCwOrM/general-divisor-theorem`](https://github.com/pCwOrM/general-divisor-theorem) |
 | **14** | **Paper 14: Elliptic Sieve** | Multi-Layer Algebraic Sieve & Vélu Isogeny Engine: 230 Curves on NSF ICARM (v1) | [**`10.5281/zenodo.23436282`**](https://doi.org/10.5281/zenodo.23436282) | [`10.5281/zenodo.23436283`](https://doi.org/10.5281/zenodo.23436283) | [**NSF ICARM Leaderboard (`user/114`)**](https://elliptic-rank.icarm.cloud/user/114): **30x #1 Gold Records**, 80 Top-3, 100% `log N` | [`pCwOrM/werr-elliptic-sieve`](https://github.com/pCwOrM/werr-elliptic-sieve) |
 | **15** | **Paper 15: Empirical OEV** | Empirical OEV & Liquidation Dynamics: Chainlink SVR on Base & Ethereum L1 (v2) | [**`10.5281/zenodo.23623588`**](https://doi.org/10.5281/zenodo.23623588) | [`10.5281/zenodo.23642090`](https://doi.org/10.5281/zenodo.23642090) | [🤗 HF Dataset (`1.16k+ views, 126 likes`)](https://huggingface.co/datasets/pCwOrM/werracle-oev-liquidation-dataset-2026) • 94.4% Aggregate / 98.3% Median SVR Recapture | [`pCwOrM/werracle`](https://github.com/pCwOrM/werracle) • [`pCwOrM/werrealm`](https://github.com/pCwOrM/werrealm) |
-| **HW** | **Edge Robotics Core** | Zero-Memory Embedded C/C++11 System-1 Reflex Kernel (`WerrCoreEdge.h` v0.5.1) | [**`10.5281/zenodo.22867425`**](https://doi.org/10.5281/zenodo.22867425) | [`10.5281/zenodo.22939253`](https://doi.org/10.5281/zenodo.22939253) | ATmega328P / ESP32 / STM32 (`0 Bytes Heap`, `<128B Stack`, `TR 2026/016633`) | [`pCwOrM/WERRobotics`](https://github.com/pCwOrM/WERRobotics) |
+| **HW** | **Edge Robotics Core** | Constant-Storage ($O(1)$) Embedded C/C++11 System-1 Reflex Kernel (`WerrCoreEdge.h` v0.5.1) | [**`10.5281/zenodo.22867425`**](https://doi.org/10.5281/zenodo.22867425) | [`10.5281/zenodo.22939253`](https://doi.org/10.5281/zenodo.22939253) | ATmega328P / ESP32 / STM32 (`0 Bytes Heap`, `<128B Stack`, `TR 2026/016633`) | [`pCwOrM/WERRobotics`](https://github.com/pCwOrM/WERRobotics) |
 
 
 ---
